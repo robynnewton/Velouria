@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ea;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    color: #4a3f35;
+    padding: 20px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f5f0ea;
+    color: #4a3f35;
+}
+
+/* Header */
+header {
+    background-color: #d8cfc4;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #3e342c;
+}
+
+/* Navigation */
+nav {
+    text-align: center;
+    padding: 15px;
+    background-color: #cbbfb2;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3e342c;
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    background-color: #a89784;
+    color: white;
+}
+
+/* Main Content */
+main {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Lists */
+ul {
+    line-height: 1.8;
+}
+li{
+    list-style-type:none;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Form */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #cbbfb2;
+    border-radius: 8px;
+}
+
+input[type="submit"] {
+    background-color: #a89784;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #8b7865;
+}
+
+/* Tables */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #d8cfc4;
+}
+
+th,
+td {
+    border: 1px solid #cbbfb2;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #d8cfc4;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
